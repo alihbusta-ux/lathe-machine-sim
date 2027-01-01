@@ -105,18 +105,20 @@ There is no build step. Express serves the files in `public/` directly, and the 
 
 ```text
 .
-??? server.js                  # Express/Socket.IO server and in-memory state
-??? database.sqlite            # Present but unused by the current application
-??? public/
-    ??? index.html             # Teacher/student role selection
-    ??? teacher-login.html     # Teacher PIN entry
-    ??? teacher-dashboard.html # Room, jobs, and live student dashboard
-    ??? student-login.html     # Student name and room PIN entry
-    ??? student-waiting.html   # Job waiting room and simulator handoff
-    ??? lathe.html             # Three.js simulation and controls
-    ??? CSS/style.css          # Shared application styling
+|-- server.js
+|   `-- Express/Socket.IO server and in-memory state
+|-- database.sqlite
+|   `-- Present but unused by the current application
+`-- public/
+    |-- index.html
+    |-- teacher-login.html
+    |-- teacher-dashboard.html
+    |-- student-login.html
+    |-- student-waiting.html
+    |-- lathe.html
+    `-- CSS/
+        `-- style.css
 ```
-
 ## Server endpoints
 
 The implemented REST endpoints are:
